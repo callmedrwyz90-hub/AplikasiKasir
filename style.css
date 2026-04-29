@@ -1,0 +1,165 @@
+/* Reset & Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff0f3;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Card Utama */
+.app-card {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(255, 71, 126, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #ff477e;
+    font-size: 1.8rem;
+}
+
+header p {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Input Area */
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #ffe5ec;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #ff477e;
+}
+
+.add-btn {
+    background: #ff477e;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:active {
+    transform: scale(0.95);
+}
+
+/* List Belanjaan */
+.list-section {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    max-height: 300px;
+}
+
+.item-belanja {
+    background: #fff9fa;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #ff477e;
+}
+
+.info-barang {
+    display: flex;
+    flex-direction: column;
+}
+
+.nama-item {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.tanggal-item {
+    font-size: 0.7rem;
+    color: #999;
+    font-style: italic;
+}
+
+.harga-item {
+    color: #ff477e;
+    font-weight: bold;
+    margin-top: 2px;
+}
+
+.btn-hapus-satu {
+    background: #ffccd5;
+    color: #ff477e;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+/* Footer & Total */
+.footer {
+    border-top: 2px dashed #ffe5ec;
+    padding-top: 15px;
+}
+
+.total-container {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+#totalPrice {
+    color: #ff477e;
+}
+
+.reset-btn {
+    width: 100%;
+    background: #f0f0f0;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: #888;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Modal Custom */
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); }
+.modal-content { background: white; margin: 30% auto; padding: 25px; width: 85%; max-width: 320px; border-radius: 20px; text-align: center; }
+.modal-buttons { display: flex; gap: 10px; margin-top: 20px; }
+.btn-batal { flex: 1; padding: 12px; border: none; border-radius: 10px; background: #f0f0f0; font-weight: bold; }
+.btn-oke { flex: 1; padding: 12px; border: none; border-radius: 10px; background: #ff477e; color: white; font-weight: bold; }
